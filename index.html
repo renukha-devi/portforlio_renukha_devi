@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Renukha Devi S — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">RD<span>.</span></a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-circle c1"></div>
+    <div class="hero-bg-circle c2"></div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="hero-eyebrow">BE CSE Student · NEC Kovilpatti</p>
+        <h1 class="hero-name">Renukha<br/><span>Devi S</span></h1>
+        <p class="hero-tagline">Interested in coding — learning one language at a time.<br/>C → C++ → Java → HTML/CSS</p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn-primary">View Projects</a>
+          <a href="#contact" class="btn-outline">Get in Touch</a>
+        </div>
+      </div>
+      <div class="hero-photo-wrap">
+        <div class="photo-ring"></div>
+        <img src="photo.jpg" alt="Renukha Devi S" class="hero-photo"/>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title">About me</h2>
+      <div class="about-grid">
+        <div class="about-card">
+          <div class="about-icon">&#128218;</div>
+          <h3>Who I am</h3>
+          <p>I'm Renukha Devi S, a Computer Science &amp; Engineering student at National Engineering College, Kovilpatti. I'm passionate about coding and love building things that solve real problems.</p>
+        </div>
+        <div class="about-card">
+          <div class="about-icon">&#128187;</div>
+          <h3>What I do</h3>
+          <p>I work on projects ranging from RSA cryptography tools to e-wallet applications. I enjoy exploring algorithms and building practical software solutions.</p>
+        </div>
+        <div class="about-card">
+          <div class="about-icon">&#127919;</div>
+          <h3>My goal</h3>
+          <p>To grow into a software engineer who writes clean, purposeful code — and to keep learning, one language at a time, just like I have from C all the way to the web.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-item" data-level="85">
+          <div class="skill-header">
+            <span class="skill-name">C</span>
+            <span class="skill-pct">85%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" style="--w:85%"></div></div>
+        </div>
+        <div class="skill-item" data-level="75">
+          <div class="skill-header">
+            <span class="skill-name">C++</span>
+            <span class="skill-pct">75%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" style="--w:75%"></div></div>
+        </div>
+        <div class="skill-item" data-level="70">
+          <div class="skill-header">
+            <span class="skill-name">Java</span>
+            <span class="skill-pct">70%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" style="--w:70%"></div></div>
+        </div>
+        <div class="skill-item" data-level="65">
+          <div class="skill-header">
+            <span class="skill-name">Python</span>
+            <span class="skill-pct">65%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" style="--w:65%"></div></div>
+        </div>
+        <div class="skill-item" data-level="60">
+          <div class="skill-header">
+            <span class="skill-name">HTML &amp; CSS</span>
+            <span class="skill-pct">60%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" style="--w:60%"></div></div>
+        </div>
+      </div>
+      <div class="tools-row">
+        <span class="tool-pill">Git &amp; GitHub</span>
+        <span class="tool-pill">Problem Solving</span>
+        <span class="tool-pill">Data Structures</span>
+        <span class="tool-pill">OOP</span>
+        <span class="tool-pill">Cryptography</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-num">01</div>
+          <h3>Recipe Finder</h3>
+          <p>A smart application to discover recipes based on ingredients you already have — reducing food waste and sparking creativity in the kitchen.</p>
+          <div class="project-tags">
+            <span>Python</span><span>HTML/CSS</span>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-num">02</div>
+          <h3>Codopoly</h3>
+          <p>A gamified coding challenge platform inspired by Monopoly — players write code to unlock new territories and compete in real-time.</p>
+          <div class="project-tags">
+            <span>Java</span><span>Game Logic</span>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-num">03</div>
+          <h3>RSA-Quest</h3>
+          <p>An interactive tool that demonstrates RSA encryption and decryption step-by-step, making cryptography tangible and educational.</p>
+          <div class="project-tags">
+            <span>C++</span><span>Cryptography</span>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-num">04</div>
+          <h3>E-Wallet</h3>
+          <p>A digital wallet simulation supporting balance management, transfers, and transaction history — built with a focus on security logic.</p>
+          <div class="project-tags">
+            <span>Java</span><span>OOP</span>
+          </div>
+        </div>
+      </div>
+      <div class="github-cta">
+        <a href="https://github.com/renukha-devi" target="_blank" rel="noopener" class="btn-primary">View all on GitHub ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section section-alt" id="education">
+    <div class="container">
+      <h2 class="section-title">Education</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2023 – Present</span>
+            <h3>BE — Computer Science &amp; Engineering</h3>
+            <p class="timeline-org">National Engineering College, Kovilpatti</p>
+            <p>Pursuing undergraduate engineering in CSE, building foundations in programming, algorithms, data structures, and software development.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">Before 2023</span>
+            <h3>Higher Secondary Education</h3>
+            <p class="timeline-org">Tamil Nadu State Board</p>
+            <p>Completed schooling with a focus on Mathematics and Science, which kindled an interest in logical thinking and computing.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section class="section" id="achievements">
+    <div class="container">
+      <h2 class="section-title">Achievements</h2>
+      <div class="achievements-grid">
+        <div class="achievement-card">
+          <div class="ach-icon">🏆</div>
+          <div class="ach-content">
+            <h3>HackNight'25 Participant</h3>
+            <p class="ach-org">VIT Chennai — 2025</p>
+            <p>Attended and competed in HackNight'25, one of the prominent student hackathons at VIT Chennai, gaining hands-on experience building under pressure.</p>
+          </div>
+        </div>
+        <div class="achievement-card">
+          <div class="ach-icon">💻</div>
+          <div class="ach-content">
+            <h3>4 Projects Shipped</h3>
+            <p class="ach-org">Personal &amp; Academic</p>
+            <p>Independently built and delivered four complete projects spanning cryptography, gamification, finance, and web apps.</p>
+          </div>
+        </div>
+        <div class="achievement-card">
+          <div class="ach-icon">🚀</div>
+          <div class="ach-content">
+            <h3>Multi-language Developer</h3>
+            <p class="ach-org">Self-taught journey</p>
+            <p>Progressed through C, C++, Java, Python, and HTML/CSS — each language adding a new dimension to problem-solving skills.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <h2 class="section-title">Get in touch</h2>
+      <p class="contact-sub">I'm open to opportunities, collaborations, and conversations. Drop a message!</p>
+      <div class="contact-grid">
+        <a href="mailto:renukhadevi@email.com" class="contact-card">
+          <div class="contact-icon">📧</div>
+          <div>
+            <p class="contact-label">Email</p>
+            <p class="contact-value">renukhadevi@email.com</p>
+          </div>
+        </a>
+        <a href="https://github.com/renukha-devi" target="_blank" rel="noopener" class="contact-card">
+          <div class="contact-icon">🐙</div>
+          <div>
+            <p class="contact-label">GitHub</p>
+            <p class="contact-value">github.com/renukha-devi</p>
+          </div>
+        </a>
+        <a href="https://www.linkedin.com/in/renukha-devi-104318352" target="_blank" rel="noopener" class="contact-card">
+          <div class="contact-icon">💼</div>
+          <div>
+            <p class="contact-label">LinkedIn</p>
+            <p class="contact-value">Renukha Devi S</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>Designed &amp; built by <strong>Renukha Devi S</strong> · 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
